@@ -1,0 +1,1 @@
+# CANDLEMASTER Records\n\nPrivate admin records frontend. Requires a Supabase account whose app_metadata.role is admin. Deploy separately on Vercel.\n
